@@ -22,4 +22,4 @@ sdk/obj
 
 *.o
 
-compile
+/compile/
